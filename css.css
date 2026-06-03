@@ -1,0 +1,312 @@
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Inter', sans-serif;
+background: #90D5FF;
+color: #1a1a2e;
+line-height: 1.6;
+}
+
+header {
+background: rgba(255, 255, 255, 0.95);
+backdrop-filter: blur(10px);
+box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+position: sticky;
+top: 0;
+z-index: 1000;
+padding: 1rem 2rem;
+}
+
+header ul {
+display: flex;
+justify-content: center;
+gap: 3rem;
+list-style: none;
+flex-wrap: wrap;
+}
+
+header ul li a {
+text-decoration: none;
+color: #4a5568;
+font-weight: 600;
+transition: all 0.3s ease;
+font-size: 1.1rem;
+padding: 0.5rem 1rem;
+border-radius: 8px;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+}
+
+header ul li a:hover {
+color: #90D5FF;
+background: rgba(144, 213, 255, 0.1);
+transform: translateY(-2px);
+}
+
+main {
+max-width: 1400px;
+margin: 0 auto;
+padding: 2rem;
+}
+
+/* SOBRE MIM - TORNADO CLICÁVEL */
+.sobremim-link {
+text-decoration: none;
+display: block;
+cursor: pointer;
+}
+
+#sobremim {
+background: white;
+border-radius: 20px;
+padding: 3rem;
+margin-bottom: 3rem;
+box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sobremim-link:hover #sobremim {
+transform: translateY(-5px);
+box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+
+.perfil-container {
+display: flex;
+align-items: center;
+gap: 3rem;
+flex-wrap: wrap;
+}
+
+.perfil-container img {
+width: 250px;
+height: 250px;
+border-radius: 50%;
+object-fit: cover;
+border: 4px solid #90D5FF;
+box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.perfil-info h1 {
+font-size: 2.8rem;
+margin-bottom: 0.5rem;
+color: #2d3748;
+}
+
+.perfil-info h2 {
+font-size: 1.3rem;
+color: #90D5FF;
+margin-bottom: 1rem;
+font-weight: 500;
+}
+
+.perfil-info p {
+font-size: 1.1rem;
+color: #4a5568;
+max-width: 600px;
+}
+
+.curriculo-indicador {
+margin-top: 1rem;
+display: inline-flex;
+align-items: center;
+gap: 0.5rem;
+background: #90D5FF;
+padding: 0.5rem 1rem;
+border-radius: 50px;
+color: white;
+font-size: 0.85rem;
+font-weight: 600;
+transition: all 0.3s ease;
+}
+
+.sobremim-link:hover .curriculo-indicador {
+transform: translateX(5px);
+background: #90D5FF;
+}
+
+#projetos h3, #contato h3 {
+font-size: 2rem;
+text-align: center;
+margin-bottom: 2rem;
+color: white;
+font-weight: 700;
+letter-spacing: -0.5px;
+}
+
+#cards {
+display: flex;
+gap: 2rem;
+justify-content: center;
+flex-wrap: wrap;
+margin-bottom: 3rem;
+}
+
+.card, a .card {
+background: white;
+border-radius: 15px;
+overflow: hidden;
+width: 320px;
+transition: all 0.3s ease;
+text-decoration: none;
+color: inherit;
+display: block;
+box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Estilo para os links dos cards */
+.card-link {
+text-decoration: none;
+display: block;
+}
+
+.card-link .card {
+cursor: pointer;
+}
+
+.card:hover, a .card:hover, .card-link:hover .card {
+transform: translateY(-10px);
+box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+
+.card h4 {
+padding: 1rem 1rem 0.5rem;
+font-size: 1.3rem;
+color: #2d3748;
+}
+
+.card p {
+padding: 0 4rem 1rem;
+color: #4a5568;
+line-height: 1.5;
+}
+
+.btn-acessar {
+background: #90D5FF;
+color: white;
+padding: 0.6rem;
+margin: 0 1rem 1rem 1rem;
+border-radius: 8px;
+text-align: center;
+font-weight: 600;
+transition: all 0.3s ease;
+}
+
+.btn-acessar i {
+margin-right: 8px;
+}
+
+.card:hover .btn-acessar {
+background: #90D5FF;
+}
+
+#contato {
+background: white;
+border-radius: 20px;
+padding: 2rem;
+margin-top: 2rem;
+}
+
+#contato h3 {
+color: #2d3748;
+margin-bottom: 1.5rem;
+}
+
+form fieldset {
+border: none;
+padding: 0;
+}
+
+label {
+font-weight: 600;
+color: #2d3748;
+display: block;
+margin-bottom: 0.5rem;
+}
+
+input, textarea {
+width: 100%;
+padding: 0.8rem;
+border: 2px solid #e2e8f0;
+border-radius: 10px;
+font-family: 'Inter', sans-serif;
+transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+outline: none;
+border-color: #90D5FF;
+box-shadow: 0 0 0 3px rgba(144, 213, 255, 0.1);
+}
+
+/* Botão WhatsApp - COR BRANCA */
+button {
+background: white;
+color: #25d366;
+border: 2px solid #25d366;
+padding: 1rem 2rem;
+border-radius: 50px;
+font-size: 1.1rem;
+font-weight: 600;
+cursor: pointer;
+transition: all 0.3s ease;
+width: 100%;
+}
+
+button:hover {
+transform: translateY(-2px);
+box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+background: #25d366;
+color: white;
+}
+
+footer {
+text-align: center;
+padding: 2rem;
+background: #1a1a2e;
+color: white;
+margin-top: 3rem;
+}
+
+footer a {
+color: #90D5FF;
+text-decoration: none;
+font-weight: 600;
+transition: all 0.3s ease;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+}
+
+footer a:hover {
+color: #90D5FF;
+transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+.perfil-container {
+    flex-direction: column;
+    text-align: center;
+}
+
+header ul {
+    gap: 1rem;
+}
+
+main {
+    padding: 1rem;
+}
+
+#sobremim {
+    padding: 1.5rem;
+}
+}

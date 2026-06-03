@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Almeida | Portfólio Profissional</title>
+    <link rel="stylesheet" href="Untitled-2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header id="header">
+        <ul>
+            <li><a href="#" id="sobreMimLink"><i class="fas fa-user"></i> Sobre mim</a></li>
+            <li><a href="#projetos"><i class="fas fa-code"></i> Meus projetos</a></li>
+            <li><a href="#contato"><i class="fas fa-envelope"></i> Entre em contato</a></li>
+        </ul>
+    </header>
+    
+    <main>
+
+        <a href="https://drive.google.com/file/d/1fBFboT1_ybjARrhTdyruS8CYeaOIrmmb/view?usp=sharing" target="_blank" class="sobremim-link">
+            <section id="sobremim">
+                <div class="perfil-container">
+                    <img src="https://mail.google.com/mail/u/0?ui=2&ik=f50d440d74&attid=0.1&permmsgid=msg-f:1866198984493762305&th=19e61216bef20701&view=att&zw&disp=safe" alt="Lucas Almeida - Perfil">
+                    <div class="perfil-info">
+                        <h1>Lucas Almeida</h1>
+                        <h2>Desenvolvedor Full Stack | Designer Gráfico | Analista de Dados</h2>
+                        <p>Apaixonado por tecnologia, desenvolvendo minhas primeiras aplicações e buscando uma oportunidade para iniciar minha carreira na programação</p>
+                        <div class="curriculo-indicador">
+                            <i class="fas fa-file-alt"></i> Clique para acessar meu currículo completo →
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </a>
+
+        <section id="projetos">
+            <h3>MEUS PROJETOS</h3>
+            <div id="cards">
+                <!-- E-commerce Platform - TORNADO CLICÁVEL -->
+                <a href="#" class="card-link" target="_blank" id="ecommerceLink">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=200&fit=crop" alt="E-commerce Platform">
+                        <h4>🛒 E-commerce Platform</h4>
+                        <p>*FUTUROS PROJETOS*.</p>
+                    </div>
+                </a>
+                
+                <!-- CARD DO DASHBOARD ANALYTICS - LINK DIRETO (SEM LINHA NO TEXTO) -->
+                <a href="https://app.powerbi.com/groups/me/reports/dbf40170-5b8a-4071-8013-ddf6963dbdec?ctid=c978a5cf-afa2-42a9-a3cf-a0d9518374a7&pbi_source=linkShare" target="_blank" style="text-decoration: none;">
+                    <div class="card card-dashboard">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=200&fit=crop" alt="Dashboard Analytics">
+                        <h4>📊 Dashboard Analytics</h4>
+                        <p>Dashboard interátivo de um hotel fictício,utilizando sua base de dados e promovendo algumas automações, feito exclusivamente em power BI</p>
+                        <div class="btn-acessar">
+                            <i class="fas fa-external-link-alt"></i> Clique para acessar
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- App Mobile - TORNADO CLICÁVEL -->
+                <a href="#" class="card-link" target="_blank" id="appMobileLink">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=400&h=200&fit=crop" alt="App Mobile">
+                        <h4>📱 Dashboard Preventivo</h4>
+                        <p>*FUTUROS PROJETOS*</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h3>ENTRE EM CONTATO</h3>
+            <form id="formWhatsApp">
+                <fieldset>
+                    <label for="nome"><i class="fas fa-user"></i> Nome completo:</label>
+                    <input type="text" name="nome" id="nome" placeholder="Seu nome completo" required>
+                    <br><br>
+
+                    <label for="email"><i class="fas fa-envelope"></i> E-mail:</label>
+                    <input type="email" name="email" id="email" placeholder="seu@email.com" required>
+                    <br><br>
+                    
+                    <label for="celular"><i class="fas fa-phone"></i> Telefone:</label>
+                    <input type="tel" name="celular" id="celular" placeholder="(21) 99999-9999" required>
+                    <br><br>
+
+                    <label for="mensagem"><i class="fas fa-comment"></i> Sua mensagem:</label>
+                    <textarea name="mensagem" id="mensagem" rows="4" placeholder="Descreva seu projeto, dúvida ou proposta de trabalho..." required></textarea>
+                    <br><br>
+
+                    <button type="submit">
+                        <i class="fab fa-whatsapp"></i> Enviar via WhatsApp
+                    </button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Lucas Almeida - Todos os direitos reservados</p>
+        <br>
+        <a href="#header"><i class="fas fa-arrow-up"></i> Volte para o topo</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
